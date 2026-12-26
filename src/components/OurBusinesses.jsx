@@ -78,7 +78,7 @@ const businesses = [
   },
   {
     number: "06",
-    id: "UpquarkoTechnologies",
+    id: "UpquarkoTechnology",
     icon: "💻",
     title: "Technology Solutions",
     description:
