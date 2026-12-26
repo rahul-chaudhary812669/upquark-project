@@ -25,7 +25,7 @@ function UpquarkoTechnology() {
         {/* Hero Image */}
         <div className="group relative h-[420px] overflow-hidden rounded-[2rem] bg-[#071a35] shadow-2xl md:h-[520px]">
           <img
-            src="/images/businesses/upquarko.png"
+            src="/images/businesses/upquarko.webp"
             alt="Upquarko Technology business software solutions"
             className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
           />

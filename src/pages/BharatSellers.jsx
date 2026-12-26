@@ -10,28 +10,28 @@ const categories = [
     name: "Solar Mounting Solutions",
     description:
       "Explore solar mounting structures, mounting accessories and installation essentials designed to support reliable and efficient solar energy systems.",
-    image: "/images/businesses/bharat-seller-1.png",
+    image: "/images/businesses/bharat-seller-1.webp",
   },
   {
     number: "02",
     name: "PVC Products",
     description:
       "Discover a range of PVC products and accessories designed for practical applications across residential, commercial and industrial requirements.",
-    image: "/images/businesses/bharat-pvc.jpg",
+    image: "/images/businesses/bharat-sellers-3.webp",
   },
   {
     number: "03",
     name: "Lighting & Electrical",
     description:
       "Find essential electrical products, including LED lights, fans, switches, wires and cables for modern homes and commercial spaces.",
-    image: "/images/businesses/bharat-electrical.jpg",
+    image: "/images/businesses/bharat-sellers-4.webp",
   },
   {
     number: "04",
     name: "Makhana & Food Products",
     description:
       "Explore quality makhana and food products, bringing traditional food choices and everyday snacking essentials to customers.",
-    image: "/images/businesses/bharat-seller-2.png",
+    image: "/images/businesses/bharat-seller-2.webp",
   },
 ];
 
@@ -59,7 +59,7 @@ function BharatSellers() {
         {/* Hero Image */}
         <div className="group relative h-[420px] overflow-hidden rounded-[2rem] bg-blue-950 shadow-xl md:h-[520px]">
           <img
-            src="/images/businesses/bharat-sellers.png"
+            src="/images/businesses/bharat-sellers.webp"
             alt="Bharat Sellers shopping and product categories"
             className="h-full w-full object-contain transition duration-700 group-hover:scale-105"
           />

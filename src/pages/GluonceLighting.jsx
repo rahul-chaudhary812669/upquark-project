@@ -9,25 +9,25 @@ const products = [
     number: "01",
     name: "Lighting",
     description: "Lighting solutions designed for modern homes and commercial spaces.",
-    image: "/images/businesses/gluonce-lighting.png",
+    image: "/images/businesses/gluonce-lighting.webp",
   },
   {
     number: "02",
     name: "Fans",
     description: "Modern fan products that combine everyday comfort and functionality.",
-    image: "/images/businesses/gluonce-fans.png",
+    image: "/images/businesses/gluonce-fans.webp",
   },
   {
     number: "03",
     name: "Switches",
     description: "Electrical switches designed for contemporary spaces.",
-    image: "/images/businesses/gluonce-switches.png",
+    image: "/images/businesses/gluonce-switches.webp",
   },
    {
     number: "04",
     name: "Wires&Cables",
     description: "Reliable electrical wiring and cable solutions designed to support safe and efficient power distribution across residential and commercial spaces.",
-    image: "/images/businesses/gluonce-wires-cables.png",
+    image: "/images/businesses/gluonce-wires-cables.webp",
   }
 ];
 
@@ -61,7 +61,7 @@ function GluonceLighting() {
 
             <div className="relative overflow-hidden rounded-[28px] bg-slate-200 shadow-2xl">
               <img
-                src="/images/businesses/gluonce-lighting.png"
+                src="/images/businesses/gluonce-lighting.webp"
                 alt="Gluonce Lighting showroom displaying lights, fans and switches"
                 className="h-[380px] w-full object-cover sm:h-[480px] lg:h-[550px]"
               />

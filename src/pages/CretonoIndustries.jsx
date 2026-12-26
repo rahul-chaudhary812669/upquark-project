@@ -53,7 +53,7 @@ function CretonoIndustries() {
 
           <div className="relative">
             <img
-              src="/images/businesses/cretono.png"
+              src="/images/businesses/cretono.webp"
               alt="Cretono pipes and fittings"
               className="h-[350px] w-full rounded-3xl object-cover shadow-xl md:h-[500px]"
             />

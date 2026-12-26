@@ -137,7 +137,7 @@ const Contact = () => {
                 </h4>
 
                 <p className="mt-2 text-sm leading-6 text-slate-400">
-                  [Vipul Business Park , Sector-48]
+                  [119 C, 1st Floor Vipul Business Park , Sector-48]
                   <br />
                   [Gurugram, Haryana, 122018]
                   <br />

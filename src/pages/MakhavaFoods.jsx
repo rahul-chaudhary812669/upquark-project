@@ -40,7 +40,7 @@ function Makhava() {
             <div className="relative overflow-hidden rounded-[28px] bg-[#e8e9dd] shadow-2xl">
 
               <img
-                src="/images/businesses/makhana-foods.png"
+                src="/images/businesses/makhana-foods.webp"
                 alt="Makhava premium makhana manufacturing and products"
                 className="h-[380px] w-full object-cover sm:h-[480px] lg:h-[550px]"
               />
@@ -115,7 +115,7 @@ function Makhava() {
                 Visit Website
                 <span>↗</span>
               </a>
-              
+
 
             </div>
 

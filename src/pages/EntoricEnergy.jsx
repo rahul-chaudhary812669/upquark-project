@@ -33,7 +33,7 @@ function EntoricEnergy() {
 
             <div className="relative overflow-hidden rounded-[28px] bg-slate-200 shadow-2xl">
               <img
-                src="/images/businesses/entoric-energy.png"
+                src="/images/businesses/entoric-energy.webp"
                 alt="Entoric Energy solar energy solutions"
                 className="h-[380px] w-full object-cover sm:h-[480px] lg:h-[550px]"
               />

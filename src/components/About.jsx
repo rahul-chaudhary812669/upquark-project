@@ -4,23 +4,23 @@ import { FaArrowRight, FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
 const slides = [
   {
-    image: "/images/businesses/consumer-products.png",
+    image: "/images/businesses/consumer-products.webp",
     title: "Building Better Businesses",
   },
   {
-    image: "/images/businesses/solar-panel.png",
+    image: "/images/businesses/solar-panel.webp",
     title: "Innovation for Tomorrow",
   },
   {
-    image: "/images/businesses/manufacturing.png",
+    image: "/images/businesses/manufacturing.webp",
     title: "Growing Together",
   },
   {
-    image: "/images/businesses/distribution.png",
+    image: "/images/businesses/distribution.webp",
     title: "Growing Together",
   },
   {
-    image: "/images/businesses/technology.png",
+    image: "/images/businesses/technology.webp",
     title: "Growing Together",
   },
 ];

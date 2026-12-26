@@ -34,7 +34,7 @@ const [businessMenuOpen, setBusinessMenuOpen] = useState(false);
           <img
             src="/images/upquark-logo.png"
             alt="Upquark Group"
-            className="h-12 w-auto object-contain"
+           className="h-13 w-auto origin-left scale-125 object-contain"
           />
         </a>
 
@@ -54,9 +54,7 @@ const [businessMenuOpen, setBusinessMenuOpen] = useState(false);
             >
               {link.name}
 
-              {link.dropdown && (
-              <span className="text-xs">v</span>
-              )}
+            
             </a>
 
              {link.dropdown && (

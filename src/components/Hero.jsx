@@ -15,7 +15,7 @@ function Hero() {
     id="home"
    className="relative min-h-screen overflow-hidden bg-cover bg-center bg-no-repeat"
   style={{
-    backgroundImage: "url('/images/hero-image.png')",
+    backgroundImage: "url('/images/hero-image.webp')",
   }}
 >
       {/* Overlay for readable text */}
