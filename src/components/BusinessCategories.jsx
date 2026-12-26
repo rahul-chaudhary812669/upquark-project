@@ -36,13 +36,13 @@ const categories = [
 function BusinessCategories() {
   return (
     <section
-      id="businesses"
       className="border-y border-sky-100 bg-white/90"
     >
       <div className="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-6 py-8 sm:grid-cols-3 lg:grid-cols-6 lg:px-10">
 
         {categories.map((category) => (
-          <div
+          <a
+            href = {"#"+category.title}
             key={category.title}
             className="group flex cursor-pointer flex-col items-center text-center transition duration-300 hover:-translate-y-1"
           >
@@ -57,7 +57,7 @@ function BusinessCategories() {
             <p className="mt-2 text-xs leading-5 text-slate-500">
               {category.description}
             </p>
-          </div>
+          </a>
         ))}
 
       </div>

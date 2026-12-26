@@ -1,72 +1,60 @@
 
-function OurVision() {
+
+const OurVision = () => {
   return (
     <section
       id="vision"
-      className="relative overflow-hidden bg-slate-950 px-6 py-20 text-white lg:px-10 lg:py-28"
+      className="relative isolate overflow-hidden bg-[#071525]  py-28 text-center text-white pt-16 pb-20 lg:pt-20 lg:pb-24 "
     >
-      {/* Background decoration */}
-      <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-blue-600/20 blur-3xl" />
-      <div className="absolute -bottom-32 -left-32 h-96 w-96 rounded-full bg-cyan-500/10 blur-3xl" />
+      {/* Background Glow */}
+      <div className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[450px] w-[450px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-cyan-500/[0.08] blur-[130px]" />
 
-      <div className="relative mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-2">
+      <div className="mx-auto max-w-5xl">
 
-        {/* Left Content */}
-        <div>
-          <div className="mb-5 flex items-center gap-3">
-            <span className="h-0.5 w-8 bg-cyan-400" />
-            <p className="text-xs font-bold uppercase tracking-[3px] text-cyan-400">
-              Our Vision
-            </p>
-          </div>
+        {/* Section Label */}
+        <div className="mb-10 flex items-center justify-center gap-4">
+          <span className="h-px w-12 bg-gradient-to-r from-transparent to-cyan-400" />
 
-          <h2 className="text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">
-            Shaping Tomorrow,
-            <span className="block text-cyan-400">
-              Today.
-            </span>
-          </h2>
+          <span className="text-[11px] font-bold uppercase tracking-[0.45em] text-cyan-400 sm:text-xs">
+            Our Vision
+          </span>
 
-          <p className="mt-6 max-w-xl text-base leading-8 text-slate-300">
-            To build a forward-thinking group of businesses that
-            creates meaningful opportunities, encourages innovation
-            and contributes to a better, more sustainable future.
-          </p>
-
-          <a
-            href="#businesses"
-            className="mt-8 inline-flex items-center gap-3 rounded-lg bg-cyan-500 px-7 py-3.5 text-sm font-bold text-slate-950 transition hover:bg-cyan-400"
-          >
-            Explore Our Businesses
-            <span>→</span>
-          </a>
+          <span className="h-px w-12 bg-gradient-to-l from-transparent to-cyan-400" />
         </div>
 
-        {/* Right Content */}
-        <div className="relative">
-          <div className="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm sm:p-12">
-            <div className="mb-8 flex h-16 w-16 items-center justify-center rounded-2xl bg-cyan-400/10 text-3xl">
-              🌍
-            </div>
+        {/* Main Heading */}
+        <h2 className="text-4xl font-extrabold leading-[1.15] tracking-[-0.045em] sm:text-5xl md:text-7xl lg:text-[76px]">
+          Great Businesses
+          <span className="mt-2 block bg-gradient-to-r from-cyan-300 via-blue-400 to-cyan-300 bg-clip-text pb-2 text-transparent">
+            Build the Future.
+          </span>
+        </h2>
 
-            <p className="text-sm font-semibold uppercase tracking-[3px] text-cyan-400">
-              Our Purpose
-            </p>
+        {/* Vision Description */}
+        <p className="mx-auto mt-9 max-w-3xl text-[15px] font-normal leading-8 tracking-wide text-slate-300 sm:text-lg sm:leading-9">
+          We envision a future driven by innovation, powered by diverse
+          industries and built on meaningful opportunities.
+          Together, we aspire to create lasting value and shape
+          a better tomorrow.
+        </p>
 
-            <h3 className="mt-4 text-3xl font-bold leading-snug sm:text-4xl">
-              Creating Value.
-              <span className="block text-slate-400">
-                Inspiring Progress.
-              </span>
-            </h3>
-
-            <div className="mt-8 h-1 w-20 rounded-full bg-cyan-400" />
-          </div>
+        {/* Decorative Divider */}
+        <div className="mx-auto mt-12 flex items-center justify-center gap-2">
+          <span className="h-1 w-1 rounded-full bg-cyan-400/50" />
+          <span className="h-px w-20 bg-gradient-to-r from-transparent via-cyan-400 to-transparent" />
+          <span className="h-1.5 w-1.5 rounded-full bg-cyan-400 shadow-[0_0_12px_#22d3ee]" />
+          <span className="h-px w-20 bg-gradient-to-r from-transparent via-cyan-400 to-transparent" />
+          <span className="h-1 w-1 rounded-full bg-cyan-400/50" />
         </div>
+
+        {/* Bottom Tagline */}
+        <p className="mt-8 text-[10px] font-bold uppercase tracking-[0.25em] text-cyan-300/90 sm:text-xs sm:tracking-[0.4em]">
+          One Vision. Multiple Industries. Endless Possibilities.
+        </p>
 
       </div>
     </section>
   );
-}
+};
 
 export default OurVision;
